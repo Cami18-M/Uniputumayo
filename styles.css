@@ -1,0 +1,136 @@
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  font-family: Segoe UI ", system-ui";
+  color: #2c3e50;
+  background-color: #f4f6f9;
+  margin-bottom: 80px;
+}
+
+.navbar-uniregistro {
+  background: linear-gradient(135deg, #1a3c6e, #2b5a9e) !important;
+  padding: 0.75rem 0;
+}
+
+.navbar-uniregistro .navbar-brand {
+  font-size: 1.4rem;
+  letter-spacing: 0.5px;
+  color: #fff;
+}
+
+.navbar-uniregistro .nav-link {
+  color: rgba(255, 255, 255, 0.8) !important;
+  font-weight: 500;
+  padding: 0.5rem 1rem !important;
+  border-radius: 8px;
+  transition:
+    background 0.3s ease,
+    color 0.3s ease;
+}
+
+.navbar-uniregistro .nav-link:hover,
+.navbar-uniregistro .nav-link.active {
+  color: #fff !important;
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+.hero {
+  min-height: calc(100vh - 80px);
+  background: linear-gradient(135deg, #eef2f7 0%, #dce3ed 100%);
+  padding: 4rem 0;
+}
+
+.hero-title {
+  color: #1a3c6e;
+  font-size: 2.8rem;
+  line-height: 1.2;
+}
+
+.hero-description {
+  color: #6c757d;
+  font-size: 1.15rem;
+  max-width: 520px;
+}
+
+.hero .btn-primary {
+  background-color: #1a3c6e;
+  border-color: #1a3c6e;
+  padding: 0.7rem 2rem;
+  font-weight: 600;
+  border-radius: 8px;
+  transition: all var(0.3s ease);
+}
+
+.hero .btn-primary:hover {
+  background-color: #2b5a9e;
+  border-color: #2b5a9e;
+  transform: translateY(-2px);
+  box-shadow: var(0 4px 12px rgba(0, 0, 0, 0.1));
+}
+
+.hero-img {
+  max-height: 400px;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: transform var(0.3s ease);
+}
+
+.hero-img:hover {
+  transform: scale(1.02);
+}
+
+.modal-header {
+  border-bottom: none;
+  border-radius: var(8px) var(8px) 0 0;
+}
+
+.error-msg {
+  color: #dc3545;
+  font-size: 0.85rem;
+  margin-top: 0.25rem;
+  min-height: 1.25rem;
+}
+
+.table-uniregistro {
+  --bs-table-bg: #1a3c6e;
+  --bs-table-color: #fff;
+}
+
+.table-uniregistro th {
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.footer-uniregistro {
+  background-color: #0e213d;
+  color: rgba(255, 255, 255, 0.829);
+  text-align: center;
+  padding: 1.25rem 0;
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+}
+
+.footer-uniregistro p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: auto;
+    padding: 3rem 0;
+  }
+
+  .hero-title {
+    font-size: 1.8rem;
+  }
+
+  .hero-description {
+    font-size: 1rem;
+  }
+}
