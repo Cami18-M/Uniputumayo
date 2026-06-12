@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Uniputumayo - Sistema de registro de usuarios universitarios. Gestiona estudiantes, docentes y personal administrativo de forma rápida y sencilla."
+    />
+    <meta
+      name="keywords"
+      content="registro universitario, estudiantes, docentes, administrativos, sistema de registro, universidad"
+    />
+    <meta name="author" content="Uniputumayo" />
+    <title>UniPutumayo — Sistema de Registro</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <nav
+        class="navbar navbar-expand-lg navbar-dark navbar-uniregistro shadow-sm"
+      >
+        <div class="container">
+          <a class="navbar-brand fw-bold" onclick="location.href = 'index.html'"
+            >Uniputumayo</a
+          >
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item">
+                <a
+                  class="nav-link active"
+                  onclick="location.href = 'index.html'"
+                  >Inicio</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" onclick="location.href = 'usuarios.html'"
+                  >Ver Usuarios</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="hero d-flex align-items-center">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-lg-6 text-center text-lg-start mb-4 mb-lg-0">
+              <h1 class="display-4 fw-bold hero-title">
+                Bienvenido al Sistema de Registro Universitario
+              </h1>
+              <p class="lead hero-description mt-3">
+                web para la gestion del registro de estudiante
+              </p>
+              <button
+                class="btn btn-primary btn-lg mt-3"
+                data-bs-toggle="modal"
+                data-bs-target="#registroModal"
+              >
+                Registrarse
+              </button>
+            </div>
+            <div class="col-lg-6 text-center">
+              <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5uzlovnhcaEx4eGf8PMNqBlMDxjluZOKVjw&s"
+                alt="Grupo de estudiantes universitarios caminando por el campus"
+                class="img-fluid rounded shadow hero-img"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div
+        class="modal fade"
+        id="registroModal"
+        tabindex="-1"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header bg-primary text-white">
+              <h5 class="modal-title">Registro de Usuario Universitario</h5>
+              <button
+                type="button"
+                class="btn-close btn-close-white"
+                data-bs-dismiss="modal"
+              ></button>
+            </div>
+            <div class="modal-body">
+              <form id="registroForm" novalidate>
+                <div class="mb-3">
+                  <label for="nombreCompleto" class="form-label"
+                    >Nombre Completo</label
+                  >
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="nombreCompleto"
+                    placeholder="Ej: Juan Pérez"
+                  />
+                  <div id="errorNombre" class="error-msg"></div>
+                </div>
+
+                <div class="mb-3">
+                  <label for="email" class="form-label"
+                    >Correo Electrónico</label
+                  >
+                  <input
+                    type="email"
+                    class="form-control"
+                    id="email"
+                    placeholder="correo@universidad.edu"
+                  />
+                  <div id="errorEmail" class="error-msg"></div>
+                </div>
+
+                <div class="mb-3">
+                  <label for="telefono" class="form-label"
+                    >Número de Teléfono</label
+                  >
+                  <input
+                    type="tel"
+                    class="form-control"
+                    id="telefono"
+                    placeholder="3001234567"
+                    maxlength="10"
+                  />
+                  <div id="errorTelefono" class="error-msg"></div>
+                </div>
+
+                <div class="mb-3">
+                  <label for="password" class="form-label">Contraseña</label>
+                  <input
+                    type="password"
+                    class="form-control"
+                    id="password"
+                    placeholder="Mínimo 6 caracteres"
+                  />
+                  <div id="errorPassword" class="error-msg"></div>
+                </div>
+
+                <div class="mb-3">
+                  <label for="confirmPassword" class="form-label"
+                    >Confirmar Contraseña</label
+                  >
+                  <input
+                    type="password"
+                    class="form-control"
+                    id="confirmPassword"
+                    placeholder="Repite la contraseña"
+                  />
+                  <div id="errorConfirm" class="error-msg"></div>
+                </div>
+
+                <button type="submit" class="btn btn-success w-100">
+                  Registrar
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer-uniregistro">
+      <div class="container">
+        <p>&copy; 2026 UniRegistro — Sistema de Registro Universitario</p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
